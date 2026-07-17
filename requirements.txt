@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+httpx
+boto3
+pydantic
+pydantic-settings
+python-dotenv
+itsdangerous
+python-multipart
+python-docx
+sentence-transformers

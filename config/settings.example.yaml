@@ -1,0 +1,15 @@
+daily_application_cap: 10
+daily_email_cap: 5
+match_score_threshold: 65
+enabled_sources:
+  - adzuna
+  - jooble
+  - serpapi
+  - remoteok
+  - remotive
+  - arbeitnow
+  - himalayas
+  - jobicy
+  - theirstack
+paused: false
+active_resume_docx_key: null
