@@ -9,3 +9,7 @@ itsdangerous
 python-multipart
 python-docx
 sentence-transformers
+playwright
+google-api-python-client
+google-auth
+langgraph

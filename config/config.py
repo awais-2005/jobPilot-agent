@@ -23,6 +23,14 @@ class Settings(BaseSettings):
     JOOBLE_API_KEY: str | None = None
     SERPAPI_KEY: str | None = None
     THEIRSTACK_API_KEY: str | None = None
+    GMAIL_OAUTH_TOKEN_JSON: str | None = None
+    DISCORD_WEBHOOK_URL: str | None = None
+    APPLICANT_ADDRESS_LINE1: str | None = None
+    APPLICANT_ADDRESS_LINE2: str | None = None
+    APPLICANT_CITY: str | None = None
+    APPLICANT_STATE: str | None = None
+    APPLICANT_POSTAL_CODE: str | None = None
+    APPLICANT_COUNTRY: str | None = None
 
     model_config = SettingsConfigDict(
         env_file=".env",

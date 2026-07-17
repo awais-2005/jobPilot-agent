@@ -37,3 +37,18 @@ class AgentState(TypedDict):
     manual_followups: Annotated[list[dict], operator.add]
     paused: bool
     errors: Annotated[list[str], operator.add]
+
+
+class InboxState(TypedDict):
+    since_timestamp: str
+    new_messages: Annotated[list[dict], operator.add]
+    current_message: Optional[dict]
+    classification_result: Optional[dict]
+    processed_count: int
+    errors: Annotated[list[str], operator.add]
+
+
+class DigestState(TypedDict):
+    digest_date: str      # UTC calendar date this digest covers, e.g. "2026-07-16"
+    stats: Optional[dict]
+    errors: Annotated[list[str], operator.add]
